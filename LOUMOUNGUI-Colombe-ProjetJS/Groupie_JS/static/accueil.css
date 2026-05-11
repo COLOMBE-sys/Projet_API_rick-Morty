@@ -1,0 +1,144 @@
+body {
+
+  font-family:'Bangers', cursive;
+    letter-spacing: 2px;
+    background-image: url('../img/image6.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #333;
+    margin: 0;
+    padding: 0;
+     
+}
+
+
+h1{
+   font-size: 5rem;
+ font-family:'Bangers', cursive;
+    letter-spacing: 2px;
+    color: #f584de;
+    text-align: center;
+    filter: drop-shadow(0 0 15px rgba(252, 63, 173, 0.932));  
+    text-shadow: 2px 2px 4px rgba(252, 0, 71, 0.5);
+    margin: 0;
+    
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+}
+
+/* CENTRAGE PRINCIPAL */
+.ABOUT {
+ display: flex;
+    flex-direction: column; /* Aligne les éléments verticalement */
+    align-items: center;    
+    gap: 180px;              /* Ajoute un espace entre les deux blocs */
+}
+
+
+.INFO {
+    font-size: 28px;
+    font-family: 'Bangers', cursive;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #b1ff14; 
+    filter: drop-shadow(0 0 15px rgb(140, 3, 55));  
+    text-shadow: 2px 2px 4px #74ac04;
+    text-align: center;
+    margin: 0;
+
+    /* --- Animation --- */
+    display: inline-block;
+    animation: flotter 3s ease-in-out infinite;
+}
+
+/* --- Mouvement du texte --- */
+@keyframes flotter {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px); 
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/*Partie à propos*/
+.ABOUT2{
+  font-size: 1.5rem;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #1a4db3 0%, #1a1d23 100%);
+  border-bottom: 3px solid #f584de;
+  width: 70%;
+  background: #81023943;
+  text-shadow: 0 10px 30px rgb(13, 7, 0); 
+  color:white ;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* EFFET FLOTTANT HOVER */
+.ABOUT2:hover {
+  transform: translateY(-8px);
+  color: white;
+   background: linear-gradient(45deg, #dfb0217a, #e4255e7a);
+}
+
+
+
+
+
+.ABOUT2 h2 {
+    letter-spacing: 2px;
+    border-bottom: 2px solid #39FF14;
+    color: #39FF14;
+    filter: drop-shadow(0 0 15px rgb(140, 3, 55));  
+    text-shadow: 2px 2px 4px rgb(3, 2, 2);
+}
+
+
+/* BOUTON */
+.btn-primary {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  font-size: 1rem;
+
+   background: linear-gradient(45deg, #ff4ecd, #7a00ff);
+  color: rgb(6, 3, 3);
+  padding: 12px 25px;
+
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+/* HOVER BOUTON */
+.btn-primary:hover {
+  background: linear-gradient(135deg, #fa8fe3, #e60672);
+color: white;
+border: none;
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 24px;
+  color: rgb(255, 255, 255);
+    filter: drop-shadow(0 0 15px rgb(14, 14, 13));  
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+  font-weight: bold;
+}
